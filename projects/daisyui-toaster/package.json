@@ -1,6 +1,6 @@
 {
   "name": "daisyui-toaster",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "author": {
     "name": "jjs98"
   },
@@ -17,8 +17,8 @@
   "license": "MIT",
   "description": "An Angular component and service to enhance the daisyui toast experience.",
   "peerDependencies": {
-    "@angular/common": "^21.2.0",
-    "@angular/core": "^21.2.0",
+    "@angular/common": "^22.0.0",
+    "@angular/core": "^22.0.0",
     "daisyui": "^5.5.0",
     "tailwindcss": "^4.2.0"
   },
